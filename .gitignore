@@ -1,0 +1,13 @@
+# Never commit soundbanks: they belong to Microsoft/iniBuilds and AEK
+*.pck
+*.PCK
+*.Pck
+*.bnk
+*.wem
+
+# setup output on a user's PC
+mod/zz-a330-voyager-a330-sound/layout.json
+
+# local copies of original files used for building
+inputs/
+__pycache__/
