@@ -9,9 +9,9 @@ Gives the Nattani **A330 Voyager / MRTT** the sound of the default MSFS 2024 **A
 | | |
 |---|---|
 | MSFS 2024 | with the default **A330** installed (not only streamed) |
-| Nattani **A330 Voyager** | in Community (`nattani-a330-voyager`) |
-| Headwind **A330-900 (A339X)** | in Community: the Voyager's systems run on it |
-| **AEK A330 sound mod** | in Community (`xAEKSND_A330`) |
+| Nattani **A330 Voyager** ([flightsim.to](https://flightsim.to/addon/84140/a330-243-mrtt-voyager)) | in Community (`nattani-a330-voyager`) |
+| Headwind **A330-900 (A339X)** ([flightsim.to](https://flightsim.to/addon/18198/airbus-a330-900neo-conversion)) | in Community: the Voyager's systems run on it |
+| **AEK A330 Sound Enhancement** ([flightsim.to](https://flightsim.to/addon/108717/a330-sound-enhancement)) | in Community (`xAEKSND_A330`) |
 
 This repository contains **no soundbank (`.pck`) files**. Setup links your own installed copies into the mod on your PC.
 
@@ -63,10 +63,10 @@ The variable map, model-part map, N1/N2 scale and cockpit click map are tables a
 | Part | Author | Terms |
 |---|---|---|
 | A330 soundbank (`microsoft_a330.pc.pck`) | Microsoft / iniBuilds | Part of MSFS 2024. **Not included**; each user's own copy is linked locally |
-| AEK soundbank (`AEK_A330_SND.pc.pck`) | AEK | **Not included**, not modified. AEK's terms forbid unauthorized redistribution or modification of the `.pck` |
+| AEK soundbank (`AEK_A330_SND.pc.pck`) | [AEK](https://flightsim.to/addon/108717/a330-sound-enhancement) | **Not included**, not modified. AEK's terms forbid unauthorized redistribution or modification of the `.pck` |
 | `sound.xml` (derived from AEK's) | AEK, with changes listed in CHANGES.md | AEK's terms, included **with AEK's permission** (pending) |
-| Voyager model files (8, patched) | Nattani | Nattani's terms, included **with Nattani's permission** |
-| `ModelBehaviorDefs/VOYAGER_SND` | Headwind Simulations (A339X), based on FlyByWire | **GNU GPL v3**, modified copies (sound names only); see its NOTICE.txt |
+| Voyager model files (8, patched) | [Nattani](https://flightsim.to/addon/84140/a330-243-mrtt-voyager) | Nattani's terms, included **with Nattani's permission** |
+| `ModelBehaviorDefs/VOYAGER_SND` | [Headwind Simulations](https://flightsim.to/addon/18198/airbus-a330-900neo-conversion) (A339X), based on FlyByWire | **GNU GPL v3**, modified copies (sound names only); see its NOTICE.txt |
 | Setup scripts, `build/build.py`, docs | this repository | GNU GPL v3 ([LICENSE](LICENSE)) |
 
 Not affiliated with Microsoft, iniBuilds, AEK, Nattani, Headwind Simulations or FlyByWire Simulations.
